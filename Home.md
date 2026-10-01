@@ -10,4 +10,4 @@ Welcome to the EPP622-2026-Test2 wiki!
 here is some code
 ```
 
-here is 'directory' in text
+here is `directory` in text
