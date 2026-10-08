@@ -52,7 +52,7 @@ ln -s ../../../test2/ref/* .
 
 ### Commands
 
-```
+```bash
 cd /lustre/isaac24/proj/UTK0505/rkucera/test2
 # make directory for analyses
 mkdir analyses
@@ -61,7 +61,7 @@ cd analyses
 mkdir fastqc
 ```
 ### make loop for fastqc
-```
+```bash
 nano fast_qc_loop.txt
 # loop is below:
 for file in ../../reads/*fastq.gz
