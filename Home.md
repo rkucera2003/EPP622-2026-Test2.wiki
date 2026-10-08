@@ -52,6 +52,24 @@ ln -s ../../../test2/ref/* .
 
 ### Commands
 
+```
+cd /lustre/isaac24/proj/UTK0505/rkucera/test2
+# make directory for analyses
+mkdir analyses
+cd analyses
+# make directory for fastqc results
+mkdir fastqc
+```
+### make loop for fastqc
+```
+nano fast_qc_loop.txt
+# loop is below:
+for file in ../../reads/*fastq.gz
+do
+        fastqc -t 8 -o . "$file"
+done
+```
+
 Comments 
 
 ```
