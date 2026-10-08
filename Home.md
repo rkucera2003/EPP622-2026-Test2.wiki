@@ -21,7 +21,7 @@ here is `directory` in text
 
 **Each command needs a comment.** What are you running and why? No need to be too long, but something like "Running FastQC to check the quality of the reads."
 
-Your Name: -
+Your Name: Ryan Kucera
 
 Server: -
 
