@@ -69,7 +69,11 @@ do
         fastqc -t 8 -o . "$file"
 done
 ```
-
+## MultiQC
+```bash
+multiqc .
+# this runs multiqc on all our fastqc and outputs in current directory: /lustre/isaac24/proj/UTK0505/rkucera/test2/analyses/fastqc
+```
 Comments 
 
 ```
