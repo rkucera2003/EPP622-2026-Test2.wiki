@@ -32,7 +32,20 @@ Repository URL: -
 Create directory and symbolically link provided files.
 
 ```bash
+# Create test2 directory
 mkdir test2
+cd test2
+# Create subdirectories
+mkdir check
+mkdir ref
+mkdir reads
+# symbolically link all content to respective directories
+cd reads
+ln -s ../../../test2/reads/*fastq.gz .
+cd ../check
+ln -s ../../../test2/check/* .
+cd ../ref
+ln -s ../../../test2/ref/* .
 ```
 
 ## Step 1: Quality Control (FastQC + MultiQC)
