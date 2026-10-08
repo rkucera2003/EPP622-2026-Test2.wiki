@@ -116,7 +116,45 @@ ADVICE: Its easier to compare the reads pre and post trimming if you run multiqc
 Comments 
 
 ```
-commands
+# activate snps conda environment if not already done
+conda activate snps
+cd /lustre/isaac24/proj/UTK0505/rkucera/test2/analyses
+mkdir fastp
+cd fastp
+# link raw data
+ln -s /lustre/isaac24/proj/UTK0505/rkucera/test2/reads/*gz .
+# create loop for fastp
+nano fastp_loop
+#below is code for loop:
+for R1 in /lustre/isaac24/proj/UTK0505/rkucera/test2/reads/*_R1.fastq.gz
+do
+    basename=$(echo "$R1" | sed 's/_R1.fastq.gz//')
+    echo $R1
+    echo $basename
+
+
+    fastp   --in1 ${basename}_R1.fastq.gz \
+        --out1 ${basename}_R1.trimmed.fastq.gz \
+        --in2 ${basename}_R2.fastq.gz \
+        --out2 ${basename}_R2.trimmed.fastq.gz \
+        --detect_adapter_for_pe \
+        --trim_poly_g \
+        --thread 32 \
+        --json ${basename}.fastp.json \
+        --html ${basename}.fastp.html
+
+done
+```
+## Move results to fastp, to keep things organized!
+```
+mv /lustre/isaac24/proj/UTK0505/rkucera/test2/reads/*trimmed.fastq.gz \
+   /lustre/isaac24/proj/UTK0505/rkucera/test2/analyses/fastp/
+
+mv /lustre/isaac24/proj/UTK0505/rkucera/test2/reads/*.fastp.json \
+   /lustre/isaac24/proj/UTK0505/rkucera/test2/analyses/fastp/
+
+mv /lustre/isaac24/proj/UTK0505/rkucera/test2/reads/*.fastp.html \
+   /lustre/isaac24/proj/UTK0505/rkucera/test2/analyses/fastp/
 ```
 
 MultiQC gives a rounded number for total reads and does not report total bases per sample. To find out those numbers use this:
