@@ -115,7 +115,7 @@ ADVICE: Its easier to compare the reads pre and post trimming if you run multiqc
 
 Comments 
 
-```
+```bash
 # activate snps conda environment if not already done
 conda activate snps
 cd /lustre/isaac24/proj/UTK0505/rkucera/test2/analyses
@@ -146,7 +146,7 @@ do
 done
 ```
 ## Move results to fastp, to keep things organized!
-```
+```bash
 mv /lustre/isaac24/proj/UTK0505/rkucera/test2/reads/*trimmed.fastq.gz \
    /lustre/isaac24/proj/UTK0505/rkucera/test2/analyses/fastp/
 
