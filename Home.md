@@ -32,7 +32,7 @@ Repository URL: -
 Create directory and symbolically link provided files.
 
 ```bash
-commands
+mkdir test2
 ```
 
 ## Step 1: Quality Control (FastQC + MultiQC)
