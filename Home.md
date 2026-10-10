@@ -248,7 +248,183 @@ MultiQC report path and name: `_______`
 Comments 
 
 ```
-commands
+cd /lustre/isaac24/proj/UTK0505/rkucera/test2/analyses
+mkdir bcftools
+cd bcftools
+ln -s /lustre/isaac24/proj/UTK0505/rkucera/test2/analyses/bwamem2/*.bam . 
+ln -s /lustre/isaac24/proj/UTK0505/rkucera/test2/analyses/bwamem2/*.bam.bai .
+
+#for loop code bcftools
+# Move into your bcftools directory
+cd /lustre/isaac24/proj/UTK0505/rkucera/test2/analyses/bcftools
+nano bcf_loop.txt
+# Reference genome path
+REF=/lustre/isaac24/proj/UTK0505/rkucera/test2/ref/sacCer3.fa
+
+# Loop over all BAM files
+for BAM in *.bam
+do
+    SAMPLE="${BAM%.sorted.bam}"
+    echo "Processing $SAMPLE"
+
+    bcftools mpileup \
+        -f "$REF" \
+        -a AD,ADF,ADR,DP,SP \
+        -q 5 \
+        -d 250 \
+        -Ou \
+        --threads 32 \
+        -o "${SAMPLE}.pileup.bcf"
+done 
+
+# look at mpileup
+nano  index_region_view_loop.txt
+# Run from /lustre/isaac24/proj/UTK0505/rkucera/test2/analyses/bcftools
+
+for SAMPLE in Sample_A Sample_B Sample_C Sample_D
+do
+    echo "Indexing and viewing region for $SAMPLE"
+
+    # Index the pileup file (force overwrite if index already exists)
+    bcftools index -f "${SAMPLE}.pileup.bcf"
+
+    # View region Chr01:10000–200000 and show last few lines
+    bcftools view -r Chr01:10000-200000 "${SAMPLE}.pileup.bcf" | tail
+done
+
+
+# Now we turn the likelihoods into actual genotypes
+nano bcf_call_loop2
+for PILEUP in *.pileup.bcf
+do
+    SAMPLE="${PILEUP%.pileup.bcf}"
+    echo "Calling variants for $SAMPLE"
+
+    bcftools call \
+        -m \
+        -v \
+        -Ob \
+        --threads 36 \
+        -o "${SAMPLE}.raw.bcf" \
+        "$PILEUP"
+done
+
+# now look at some genotypes
+nano index_region_view_loop.txt
+# Run from /lustre/isaac24/proj/UTK0505/rkucera/test2/analyses/bcftools
+
+for SAMPLE in Sample_A Sample_B Sample_C Sample_D
+do
+    echo "Viewing region Chr01:10000-2000000 for $SAMPLE"
+
+    bcftools view \
+        -r Chr01:10000-2000000 \
+        "${SAMPLE}.raw.bcf" | tail
+done
+
+# view how many variants we got
+nano stats_loop.txt
+
+#!/bin/bash
+# Run from /lustre/isaac24/proj/UTK0505/rkucera/test2/analyses/bcftools
+
+for SAMPLE in Sample_A Sample_B Sample_C Sample_D
+do
+    echo "Generating stats for $SAMPLE"
+
+    bcftools stats \
+        "${SAMPLE}.raw.bcf" \
+        > "${SAMPLE}.raw.stats.txt"
+done
+
+# now filtering
+
+nano filter_loop.txt
+#!/bin/bash
+# Run from /lustre/isaac24/proj/UTK0505/rkucera/test2/analyses/bcftools
+
+for SAMPLE in Sample_A Sample_B Sample_C Sample_D
+do
+    echo "Filtering SNPs for $SAMPLE"
+
+    # Filter variants by type, mapping quality, and depth
+    bcftools filter \
+        -i 'TYPE="snp" & INFO/MQ>=40 & FORMAT/DP>=10' \
+        -o "${SAMPLE}.filteredMQ40DP10.bcf" \
+        "${SAMPLE}.raw.bcf"
+
+    echo "Generating stats for $SAMPLE"
+    bcftools stats \
+        "${SAMPLE}.filteredMQ40DP10.bcf" \
+        > "${SAMPLE}.filteredMQ40DP10.stats.txt"
+done
+
+# now biallelic snps
+nano bcf_biallelic_snps.txt
+
+#!/bin/bash
+# Run from /lustre/isaac24/proj/UTK0505/rkucera/test2/analyses/bcftools
+
+for SAMPLE in Sample_A Sample_B Sample_C Sample_D
+do
+    echo "Extracting biallelic SNPs for $SAMPLE"
+
+    # Keep only biallelic SNPs and compress output
+    bcftools view \
+        --types snps \
+        -m2 -M2 \
+        -Oz \
+        -o "b${SAMPLE}.filteredMQ40DP10Biallelic.vcf.gz" \
+        "${SAMPLE}.filteredMQ40DP10.bcf"
+
+    echo "Generating stats for $SAMPLE"
+    bcftools stats \
+        "b${SAMPLE}.filteredMQ40DP10Biallelic.vcf.gz" \
+        > "b${SAMPLE}.filteredMQ40DP10Biallelic.stats.txt"
+done
+
+# now Make file of bams
+ls /lustre/isaac24/proj/UTK0505/rkucera/test2/analyses/bwamem2/*bam > bam_list.txt
+
+# run SNP calling
+nano run_snp_calling
+#!/bin/bash
+# Run from /lustre/isaac24/proj/UTK0505/rkucera/test2/analyses/bcftools
+
+# Step 1: Generate pileup and call variants
+bcftools mpileup \
+  -Ou \
+  -q 5 \
+  -b bam_list.txt \
+  -f /lustre/isaac24/proj/UTK0505/rkucera/test2/ref/sacCer3.fa \
+  -a AD,ADF,ADR,DP,SP | \
+bcftools call \
+  -m \
+  -v \
+  -Oz \
+  -o test2_data.raw.vcf.gz
+
+# Step 2: Generate stats for raw variants
+bcftools stats test2_data.raw.vcf.gz > test2_data.raw.stats.txt
+
+# Step 3: Filter SNPs by quality and depth
+bcftools filter \
+  -i 'TYPE="snp" & INFO/MQ>=40 & FORMAT/DP>=10' \
+  -o test2_data.filteredMQ40DP10.vcf.gz \
+  test2_data.raw.vcf.gz
+
+# Step 4: Generate stats for filtered variants
+bcftools stats test2_data.filteredMQ40DP10.vcf.gz > test2_data.filteredMQ40DP10.stats.txt
+
+
+
+
+
+
+
+
+
+
 ```
 
 ### Results
