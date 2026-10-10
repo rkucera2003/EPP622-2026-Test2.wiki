@@ -125,7 +125,7 @@ cd fastp
 ln -s /lustre/isaac24/proj/UTK0505/rkucera/test2/reads/*gz .
 # create loop for fastp
 nano fastp_loop
-#below is code for loop:
+#below is code for loop, with poly G trim included:
 for R1 in /lustre/isaac24/proj/UTK0505/rkucera/test2/reads/*_R1.fastq.gz
 do
     basename=$(echo "$R1" | sed 's/_R1.fastq.gz//')
@@ -176,10 +176,10 @@ For each sample, report R1 + R2. Use the reference genome size above to calculat
 
 | Sample | Reads before | Reads after | Mean length before | Mean length after |
 | --- | --- | --- | --- | --- |
-| A | \- | \- | \- | \- |
-| B | \- | \- | \- | \- |
-| C | \- | \- | \- | \- |
-| D | \- | \- | \- | \- |
+| A | \804650+804650 | \804650+804650 | \150+150 | \150+150 |
+| B | \160930+160930 | \160930+160930 | \150+150 | \150+150 |
+| C | \804650+804650 | \788629+788629 | \150+150 | \125.9+125.8 |
+| D | \804650+804650 | \804650+804650 | \150+150 | \150+150 |
 
 ## Step 3: Alignment (bwa-mem2 + samtools)
 
