@@ -1,1 +1,58 @@
 # Step 1
+
+## Step 1: Quality Control (FastQC + MultiQC)
+
+### Commands
+
+```bash
+cd /lustre/isaac24/proj/UTK0505/rkucera/test2
+# make directory for analyses
+mkdir analyses
+cd analyses
+# make directory for fastqc results
+mkdir fastqc
+```
+### make loop for fastqc
+```bash
+nano fast_qc_loop.txt
+# loop is below:
+for file in ../../reads/*fastq.gz
+do
+        fastqc -t 8 -o . "$file"
+done
+```
+## MultiQC
+```bash
+multiqc .
+# this runs multiqc on all our fastqc and outputs in current directory: /lustre/isaac24/proj/UTK0505/rkucera/test2/analyses/fastqc
+```
+Comments 
+
+```
+commands
+```
+
+MultiQC gives a rounded number for total reads and does not report total bases per sample. To find out those numbers use this:
+
+```
+for f in *.fastq.gz; do
+  echo -ne "$f\t"
+  zcat "$f" | awk 'NR%4==2{r++; b+=length($0)} END{printf "%d\t%d\t%.1f\n", r, b, b/r}'
+done | column -t
+```
+
+This gives the total reads, then the total bases, then the average read length for each file.
+
+### Results
+
+MultiQC report path and name: `/lustre/isaac24/proj/UTK0505/rkucera/test2/analyses/fastqc/multiqc_report.html`
+
+One sample has adapter and polyG issues, one sample has low quality, one sample has low coverage, and one is problem free. Label each sample below with its quality issues.
+For each sample, report R1 + R2.
+
+| Sample | Total reads | Total bases | Quality issues? |
+| --- | --- | --- | --- |
+| A | \- | \- | \- |
+| B | \- | \- | \- |
+| C | \- | \- | \- |
+| D | \- | \- | \- |
