@@ -170,7 +170,7 @@ This gives the total reads, then the total bases, then the average read length f
 
 ### Results
 
-Fastp report path and name: `   /lustre/isaac24/proj/UTK0505/rkucera/test2/analyses/fastp/`
+multiqc report path and name: `   /lustre/isaac24/proj/UTK0505/rkucera/test2/analyses/fastp/fastp_multiqc_report.html/`
 
 For each sample, report R1 + R2. Use the reference genome size above to calculate coverage.
 
