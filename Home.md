@@ -93,7 +93,7 @@ This gives the total reads, then the total bases, then the average read length f
 
 ### Results
 
-MultiQC report path and name: `_______`
+MultiQC report path and name: `__/lustre/isaac24/proj/UTK0505/rkucera/test2/analyses/fastqc/multiqc_report.html__`
 
 One sample has adapter and polyG issues, one sample has low quality, one sample has low coverage, and one is problem free. Label each sample below with its quality issues.
 For each sample, report R1 + R2.
