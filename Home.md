@@ -236,10 +236,10 @@ multiqc path and name: `/lustre/isaac24/proj/UTK0505/rkucera/test2/analyses/bwam
 
 | Sample | % mapped | % properly paired | Mean depth |
 | --- | --- | --- | --- |
-| A | \100 | \100 | \20x |
-| B | \100 | \100 | \4x |
-| C | \100 | \100 | \16.4x |
-| D | \100 | \100 | \19.1x |
+| A | 100 | 100 | 20x |
+| B | 100 | 100 | 4x |
+| C | 100 | 100 | 16.4x |
+| D | 100 | 100 | 19.1x |
 
 ## Step 4: Variant Calling (bcftools mpileup + call)
 
