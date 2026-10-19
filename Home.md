@@ -461,7 +461,7 @@ bcftools stats report path and name: for stringent filtering: `_______`
 | VCF | number of SNPs |
 | --- | --- |
 | raw | 4920 |
-| gentle | 4802 |
+| gentle | 4860 |
 | stringent | 4771 |
 
 ## Step 6: Evaluation Against the Truth Set
