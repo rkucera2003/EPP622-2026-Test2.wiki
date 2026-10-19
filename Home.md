@@ -443,6 +443,7 @@ Stringent: exclude variants with a QUAL less than 30 or less than 10 total read 
 
 ```bash
 #filtering gentle
+
 #filtering stringent
 ```
 
@@ -459,9 +460,9 @@ bcftools stats report path and name: for stringent filtering: `_______`
 
 | VCF | number of SNPs |
 | --- | --- |
-| raw | \- |
-| gentle | \- |
-| stringent | \- |
+| raw | 4920 |
+| gentle | 4802 |
+| stringent | 4771 |
 
 ## Step 6: Evaluation Against the Truth Set
 
