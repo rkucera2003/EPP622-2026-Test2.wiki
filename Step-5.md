@@ -13,26 +13,30 @@ Stringent: exclude variants with a QUAL less than 30 or less than 10 total read 
 
 bcftools stats  attempt2_test2_data.raw.vcf.gz > attempt2_test2_data.raw.stats.txt
 bcftools filter -i 'TYPE="snp" & QUAL>=20 & FORMAT/DP>=5' -o attempt2_test2_data.filteredQUAL20DP5.vcf.gz attempt2_test2_data.raw.vcf.gz
-bcftools stats attempt2_test2_data.filteredQUAL20DP5.vcf.gz > attempt2_test2_data.filteredQUAL20DP5.stats.txt
+
 
 
 #filtering stringent
 
 bcftools stats  a3_test2_data.raw.vcf.gz > a3_test2_data.raw.stats.txt
 bcftools filter -i 'TYPE="snp" & QUAL>=30 & INFO/MQ>=40 & FORMAT/DP>=10' --threads 32 -o a3_test2_data.filteredQUAL30MQ40DP10.vcf.gz a3_test2_data.raw.vcf.gz
-bcftools stats a3_test2_data.filteredQUAL30MQ40DP10.vcf.gz > a3_test2_data.filteredQUAL30MQ40DP10.stats.txt
+
 ```
 
 ```bash
 # bcftools stats on gentle
+bcftools stats attempt2_test2_data.filteredQUAL20DP5.vcf.gz > attempt2_test2_data.filteredQUAL20DP5.stats.txt
+
 # bcftools stats on stringent
+bcftools stats a3_test2_data.filteredQUAL30MQ40DP10.vcf.gz > a3_test2_data.filteredQUAL30MQ40DP10.stats.txt
 ```
 
 ### Results
 
-bcftools stats report path and name for gentle filtering: `_______`
+bcftools stats report path and name for gentle filtering: `___/lustre/isaac24/proj/UTK0505/rkucera/test2/analyses/bcftools/attempt_2/attempt2_test2_data.filteredQUAL20DP5.stats.txt
+____`
 
-bcftools stats report path and name: for stringent filtering: `_______`
+bcftools stats report path and name: for stringent filtering: `___/lustre/isaac24/proj/UTK0505/rkucera/test2/analyses/bcftools/attempt_3/a3_test2_data.filteredQUAL30MQ40DP10.stats.txt____`
 
 | VCF | number of SNPs |
 | --- | --- |
