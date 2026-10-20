@@ -6,7 +6,6 @@ Comments
 
 ```
 # run SNP calling
-nano run_snp_calling
 #!/bin/bash
 # Run from /lustre/isaac24/proj/UTK0505/rkucera/test2/analyses/bcftools
 
