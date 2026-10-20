@@ -4,9 +4,8 @@
 
 Comments 
 
-```
+```bash
 # run SNP calling
-!/bin/bash
 # Run from /lustre/isaac24/proj/UTK0505/rkucera/test2/analyses/bcftools
 
 # Step 1: Generate pileup and call variants
