@@ -36,4 +36,4 @@ bcftools stats test2_data.filteredMQ40DP10.vcf.gz > test2_data.filteredMQ40DP10.
 
 ### Results
 
-bcftools stats report path and name: `_______`
+bcftools stats report path and name: `___/lustre/isaac24/proj/UTK0505/rkucera/test2/analyses/bcftools/attempt_2/attempt2_test2_data.raw.stats.txt____`
