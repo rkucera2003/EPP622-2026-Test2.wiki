@@ -13,8 +13,12 @@ python3 evaluate_snps_v4.py \
 ```
 
 ```
-code
-```
+#code for raw data
+python3 evaluate_snps_v4.py \
+    --truth truth_snps.vcf --calls attempt2_test2_data.raw.vcf.gz \
+    --all-samples --tag strict --outdir outdir```
+#code for gentle filter data
+
 
 ## Directory structure
 
@@ -28,17 +32,17 @@ From `this folder` that holds all my analysis, here is the directory structure (
 
 | Sample | Filter | TP | FP | FN | Precision | Recall | F1 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| A | raw | \- | \- | \- | \- | \- | \- |
-| A | gentle | \- | \- | \- | \- | \- | \- |
+| A | raw | 4875 | 0 | 125 | 1.0 | .975 | 0.9873 |
+| A | gentle | 4856 | 0 | 144 | 1.0 | .9712 | .9854 |
 | A | strict | \- | \- | \- | \- | \- | \- |
-| B | raw | \- | \- | \- | \- | \- | \- |
-| B | gentle | \- | \- | \- | \- | \- | \- |
+| B | raw | 4422 | 23 | 578 | .9948 | 0.8844 | 0.9364 |
+| B | gentle | 4415 | 0 | 585 | 1.0 | .883 | .9379 |
 | B | strict | \- | \- | \- | \- | \- | \- |
-| C | raw | \- | \- | \- | \- | \- | \- |
-| C | gentle | \- | \- | \- | \- | \- | \- |
+| C | raw | 4871 | 2 | 129 | 0.9996 | 0.9742 | 0.9867 |
+| C | gentle | 4856 | 0 | 144 | 1.0 | .9712 | .9854 |
 | C | strict | \- | \- | \- | \- | \- | \- |
-| D | raw | \- | \- | \- | \- | \- | \- |
-| D | gentle | \- | \- | \- | \- | \- | \- |
+| D | raw | 4859 | 15 | 141 | .9969 | .9718 | .9842 |
+| D | gentle | 4842 | 1 | 158 | .9998 | .9684 | .9838 |
 | D | strict | \- | \- | \- | \- | \- | \- |
 
 ## Assignment Analysis - Questions to answer
