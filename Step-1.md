@@ -52,7 +52,7 @@ For each sample, report R1 + R2.
 
 | Sample | Total reads | Total bases | Quality issues? |
 | --- | --- | --- | --- |
-| A | \- | \- | \- |
-| B | \- | \- | \- |
-| C | \- | \- | \- |
-| D | \- | \- | \- |
+| A | 804650 + 804650 | 120697500 | No issues |
+| B | 160930 + 160930 | 24139500 | low coverage |
+| C | 804650 + 804650 | 120697500 | adapter/polyG |
+| D | 804650 + 804650 | 120697500 | low quality |
