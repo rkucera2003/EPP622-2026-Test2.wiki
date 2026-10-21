@@ -96,4 +96,5 @@ I would run premade reads through the pipeline to verify it can call SNPs correc
 Labs taught me that sequence quality and errors can affect SNPs called. It also showed me how to set parameters for calling SNPs in a gentle or stringent way. This could help me in the future evaluate whether AI code is producing correct results by comparing its variant calls to the truth set and looking at specific locations in IGV.
 
 > What is the value of learning about a computational genomics task before using AI for it — or is there none?
+
 Learning about a computational genomics task without using AI is valuable because it allows you to know whether other code and results are accurate rather than assuming they are correct. Understanding how sequencing quality, SNP calling, and filtering all lead to the result helps me recognize where errors could occur. AI can generate good code, but without the users foundational knowledge it is hard to know if the results can be trusted.
