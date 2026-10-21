@@ -26,6 +26,305 @@ From `this folder` that holds all my analysis, here is the directory structure (
 
 ```
 #output of tree command:
+.
+├── bcftools
+│   ├── attempt_1
+│   │   ├── MQ40DP10_filter_loop.txt
+│   │   ├── Sample_A.filteredMQ40DP10.bcf
+│   │   ├── Sample_A.filteredMQ40DP10.stats.txt
+│   │   ├── Sample_A.pileup.bcf
+│   │   ├── Sample_A.raw.bcf
+│   │   ├── Sample_A.raw.bcf.csi
+│   │   ├── Sample_A.raw.stats.txt
+│   │   ├── Sample_A.sorted.bam -> /lustre/isaac24/proj/UTK0505/rkucera/test2/analyses/bwamem2/Sample_A.sorted.bam
+│   │   ├── Sample_A.sorted.bam.bai -> /lustre/isaac24/proj/UTK0505/rkucera/test2/analyses/bwamem2/Sample_A.sorted.bam.bai
+│   │   ├── Sample_B.filteredMQ40DP10.bcf
+│   │   ├── Sample_B.filteredMQ40DP10.stats.txt
+│   │   ├── Sample_B.pileup.bcf
+│   │   ├── Sample_B.raw.bcf
+│   │   ├── Sample_B.raw.bcf.csi
+│   │   ├── Sample_B.raw.stats.txt
+│   │   ├── Sample_B.sorted.bam -> /lustre/isaac24/proj/UTK0505/rkucera/test2/analyses/bwamem2/Sample_B.sorted.bam
+│   │   ├── Sample_B.sorted.bam.bai -> /lustre/isaac24/proj/UTK0505/rkucera/test2/analyses/bwamem2/Sample_B.sorted.bam.bai
+│   │   ├── Sample_C.filteredMQ40DP10.bcf
+│   │   ├── Sample_C.filteredMQ40DP10.stats.txt
+│   │   ├── Sample_C.pileup.bcf
+│   │   ├── Sample_C.raw.bcf
+│   │   ├── Sample_C.raw.bcf.csi
+│   │   ├── Sample_C.raw.stats.txt
+│   │   ├── Sample_C.sorted.bam -> /lustre/isaac24/proj/UTK0505/rkucera/test2/analyses/bwamem2/Sample_C.sorted.bam
+│   │   ├── Sample_C.sorted.bam.bai -> /lustre/isaac24/proj/UTK0505/rkucera/test2/analyses/bwamem2/Sample_C.sorted.bam.bai
+│   │   ├── Sample_D.filteredMQ40DP10.bcf
+│   │   ├── Sample_D.filteredMQ40DP10.stats.txt
+│   │   ├── Sample_D.pileup.bcf
+│   │   ├── Sample_D.raw.bcf
+│   │   ├── Sample_D.raw.bcf.csi
+│   │   ├── Sample_D.raw.stats.txt
+│   │   ├── Sample_D.sorted.bam -> /lustre/isaac24/proj/UTK0505/rkucera/test2/analyses/bwamem2/Sample_D.sorted.bam
+│   │   ├── Sample_D.sorted.bam.bai -> /lustre/isaac24/proj/UTK0505/rkucera/test2/analyses/bwamem2/Sample_D.sorted.bam.bai
+│   │   ├── bSample_A.filteredMQ40DP10Biallelic.stats.txt
+│   │   ├── bSample_A.filteredMQ40DP10Biallelic.vcf.gz
+│   │   ├── bSample_B.filteredMQ40DP10Biallelic.stats.txt
+│   │   ├── bSample_B.filteredMQ40DP10Biallelic.vcf.gz
+│   │   ├── bSample_C.filteredMQ40DP10Biallelic.stats.txt
+│   │   ├── bSample_C.filteredMQ40DP10Biallelic.vcf.gz
+│   │   ├── bSample_D.filteredMQ40DP10Biallelic.stats.txt
+│   │   ├── bSample_D.filteredMQ40DP10Biallelic.vcf.gz
+│   │   ├── bam_list.txt
+│   │   ├── bcf_biallelic_snps.txt
+│   │   ├── bcf_call_loop2
+│   │   ├── bcf_look_loop.txt
+│   │   ├── bcf_loop.txt
+│   │   ├── filter_loop.txt
+│   │   ├── index_region_view_loop.txt
+│   │   ├── run_snp_calling
+│   │   ├── stats_loop.txt
+│   │   ├── test2_data.filteredMQ40DP10.stats.txt
+│   │   ├── test2_data.filteredMQ40DP10.vcf.gz
+│   │   ├── test2_data.raw.stats.txt
+│   │   └── test2_data.raw.vcf.gz
+│   ├── attempt_2
+│   │   ├── Sample_B.sorted.bam -> /lustre/isaac24/proj/UTK0505/rkucera/test2/analyses/bwamem2/Sample_B.sorted.bam
+│   │   ├── Sample_B.sorted.bam.bai -> /lustre/isaac24/proj/UTK0505/rkucera/test2/analyses/bwamem2/Sample_B.sorted.bam.bai
+│   │   ├── attempt2_SNP_calling.txt
+│   │   ├── attempt2_test2_data.filteredQUAL20DP5.stats.txt
+│   │   ├── attempt2_test2_data.filteredQUAL20DP5.vcf.gz
+│   │   ├── attempt2_test2_data.raw.stats.txt
+│   │   ├── attempt2_test2_data.raw.vcf.gz
+│   │   ├── bam_list.txt
+│   │   ├── error
+│   │   │   ├── Sample_A.filteredMQ20DP5.stats.txt
+│   │   │   ├── Sample_B.filteredMQ20DP5.stats.txt
+│   │   │   ├── Sample_C.filteredMQ20DP5.stats.txt
+│   │   │   ├── Sample_D.filteredMQ20DP5.stats.txt
+│   │   │   ├── attempt2_test2_data.filteredMQ20DP5.stats.txt
+│   │   │   ├── attempt2_test2_data.filteredMQ20DP5.vcf.gz
+│   │   │   ├── filteredMQ20DP5_loop.txt
+│   │   │   ├── module2_data.filteredMQ40DP10.stats.txt
+│   │   │   ├── module2_data.raw.stats.txt
+│   │   │   └── retry
+│   │   ├── evaluate_snps_v4.py -> /lustre/isaac24/proj/UTK0505/test2/check/evaluate_snps_v4.py
+│   │   ├── gentle_filter_retry.txt
+│   │   ├── gentle_truth_eval_output
+│   │   │   ├── Sample_A_strict_false_negatives.tsv
+│   │   │   ├── Sample_A_strict_false_positives.tsv
+│   │   │   ├── Sample_A_strict_genotype_confusion.tsv
+│   │   │   ├── Sample_B_strict_false_negatives.tsv
+│   │   │   ├── Sample_B_strict_false_positives.tsv
+│   │   │   ├── Sample_B_strict_genotype_confusion.tsv
+│   │   │   ├── Sample_C_strict_false_negatives.tsv
+│   │   │   ├── Sample_C_strict_false_positives.tsv
+│   │   │   ├── Sample_C_strict_genotype_confusion.tsv
+│   │   │   ├── Sample_D_strict_false_negatives.tsv
+│   │   │   ├── Sample_D_strict_false_positives.tsv
+│   │   │   ├── Sample_D_strict_genotype_confusion.tsv
+│   │   │   └── summary_all_runs.tsv
+│   │   ├── gentle_truth_set.txt
+│   │   ├── raw_truth_eval_output
+│   │   │   ├── Sample_A_strict_false_negatives.tsv
+│   │   │   ├── Sample_A_strict_false_positives.tsv
+│   │   │   ├── Sample_A_strict_genotype_confusion.tsv
+│   │   │   ├── Sample_B_strict_false_negatives.tsv
+│   │   │   ├── Sample_B_strict_false_positives.tsv
+│   │   │   ├── Sample_B_strict_genotype_confusion.tsv
+│   │   │   ├── Sample_C_strict_false_negatives.tsv
+│   │   │   ├── Sample_C_strict_false_positives.tsv
+│   │   │   ├── Sample_C_strict_genotype_confusion.tsv
+│   │   │   ├── Sample_D_strict_false_negatives.tsv
+│   │   │   ├── Sample_D_strict_false_positives.tsv
+│   │   │   ├── Sample_D_strict_genotype_confusion.tsv
+│   │   │   └── summary_all_runs.tsv
+│   │   ├── raw_truth_set.txt
+│   │   └── truth_snps.vcf -> /lustre/isaac24/proj/UTK0505/test2/check/truth_snps.vcf
+│   └── attempt_3
+│       ├── a3_test2_data.filteredQUAL30MQ40DP10.stats.txt
+│       ├── a3_test2_data.filteredQUAL30MQ40DP10.vcf.gz
+│       ├── a3_test2_data.raw.stats.txt
+│       ├── a3_test2_data.raw.vcf.gz
+│       ├── attempt3_SNP_calling.txt
+│       ├── bam_list.txt
+│       ├── evaluate_snps_v4.py -> /lustre/isaac24/proj/UTK0505/rkucera/test2/check/evaluate_snps_v4.py
+│       ├── stringent_filtering.txt
+│       ├── stringent_truth_eval_output
+│       │   ├── Sample_A_strict_false_negatives.tsv
+│       │   ├── Sample_A_strict_false_positives.tsv
+│       │   ├── Sample_A_strict_genotype_confusion.tsv
+│       │   ├── Sample_B_strict_false_negatives.tsv
+│       │   ├── Sample_B_strict_false_positives.tsv
+│       │   ├── Sample_B_strict_genotype_confusion.tsv
+│       │   ├── Sample_C_strict_false_negatives.tsv
+│       │   ├── Sample_C_strict_false_positives.tsv
+│       │   ├── Sample_C_strict_genotype_confusion.tsv
+│       │   ├── Sample_D_strict_false_negatives.tsv
+│       │   ├── Sample_D_strict_false_positives.tsv
+│       │   ├── Sample_D_strict_genotype_confusion.tsv
+│       │   └── summary_all_runs.tsv
+│       ├── stringent_truth_set.txt
+│       └── truth_snps.vcf -> /lustre/isaac24/proj/UTK0505/rkucera/test2/check/truth_snps.vcf
+├── bwamem2
+│   ├── Sample_A.coverage.txt
+│   ├── Sample_A.flagstat.txt
+│   ├── Sample_A.sorted.bam
+│   ├── Sample_A.sorted.bam.bai
+│   ├── Sample_A.stats.txt
+│   ├── Sample_A_R1.trimmed.fastq.gz -> /lustre/isaac24/proj/UTK0505/rkucera/test2/analyses/fastp/Sample_A_R1.trimmed.fastq.gz
+│   ├── Sample_A_R2.trimmed.fastq.gz -> /lustre/isaac24/proj/UTK0505/rkucera/test2/analyses/fastp/Sample_A_R2.trimmed.fastq.gz
+│   ├── Sample_B.coverage.txt
+│   ├── Sample_B.flagstat.txt
+│   ├── Sample_B.sorted.bam
+│   ├── Sample_B.sorted.bam.bai
+│   ├── Sample_B.stats.txt
+│   ├── Sample_B_R1.trimmed.fastq.gz -> /lustre/isaac24/proj/UTK0505/rkucera/test2/analyses/fastp/Sample_B_R1.trimmed.fastq.gz
+│   ├── Sample_B_R2.trimmed.fastq.gz -> /lustre/isaac24/proj/UTK0505/rkucera/test2/analyses/fastp/Sample_B_R2.trimmed.fastq.gz
+│   ├── Sample_C.coverage.txt
+│   ├── Sample_C.flagstat.txt
+│   ├── Sample_C.sorted.bam
+│   ├── Sample_C.sorted.bam.bai
+│   ├── Sample_C.stats.txt
+│   ├── Sample_C_R1.trimmed.fastq.gz -> /lustre/isaac24/proj/UTK0505/rkucera/test2/analyses/fastp/Sample_C_R1.trimmed.fastq.gz
+│   ├── Sample_C_R2.trimmed.fastq.gz -> /lustre/isaac24/proj/UTK0505/rkucera/test2/analyses/fastp/Sample_C_R2.trimmed.fastq.gz
+│   ├── Sample_D.coverage.txt
+│   ├── Sample_D.flagstat.txt
+│   ├── Sample_D.sorted.bam
+│   ├── Sample_D.sorted.bam.bai
+│   ├── Sample_D.stats.txt
+│   ├── Sample_D_R1.trimmed.fastq.gz -> /lustre/isaac24/proj/UTK0505/rkucera/test2/analyses/fastp/Sample_D_R1.trimmed.fastq.gz
+│   ├── Sample_D_R2.trimmed.fastq.gz -> /lustre/isaac24/proj/UTK0505/rkucera/test2/analyses/fastp/Sample_D_R2.trimmed.fastq.gz
+│   ├── bwa_loop
+│   ├── multiqc_data
+│   │   ├── llms-full.txt
+│   │   ├── multiqc.log
+│   │   ├── multiqc.parquet
+│   │   ├── multiqc_citations.txt
+│   │   ├── multiqc_data.json
+│   │   ├── multiqc_general_stats.txt
+│   │   ├── multiqc_samtools_coverage.txt
+│   │   ├── multiqc_samtools_flagstat.txt
+│   │   ├── multiqc_samtools_stats.txt
+│   │   ├── multiqc_software_versions.txt
+│   │   ├── multiqc_sources.txt
+│   │   ├── samtools-coverage-table.txt
+│   │   ├── samtools-coverage_BQ.txt
+│   │   ├── samtools-coverage_Bases.txt
+│   │   ├── samtools-coverage_Coverage.txt
+│   │   ├── samtools-coverage_MQ.txt
+│   │   ├── samtools-coverage_Mean_depth.txt
+│   │   ├── samtools-coverage_Reads.txt
+│   │   ├── samtools-flagstat-pct-table.txt
+│   │   ├── samtools-flagstat-table.txt
+│   │   ├── samtools-stats-dp.txt
+│   │   ├── samtools_alignment_plot.txt
+│   │   └── samtools_insert_size.txt
+│   ├── multiqc_report.html
+│   ├── sacCer3.fa -> /lustre/isaac24/proj/UTK0505/rkucera/test2/ref/sacCer3.fa
+│   ├── sacCer3.fa.0123
+│   ├── sacCer3.fa.amb
+│   ├── sacCer3.fa.ann
+│   ├── sacCer3.fa.bwt.2bit.64
+│   ├── sacCer3.fa.pac
+│   └── stats.loop.txt
+├── fastp
+│   ├── Sample_A.fastp.html
+│   ├── Sample_A.fastp.json
+│   ├── Sample_A_R1.fastq.gz -> /lustre/isaac24/proj/UTK0505/rkucera/test2/reads/Sample_A_R1.fastq.gz
+│   ├── Sample_A_R1.trimmed.fastq.gz
+│   ├── Sample_A_R2.fastq.gz -> /lustre/isaac24/proj/UTK0505/rkucera/test2/reads/Sample_A_R2.fastq.gz
+│   ├── Sample_A_R2.trimmed.fastq.gz
+│   ├── Sample_B.fastp.html
+│   ├── Sample_B.fastp.json
+│   ├── Sample_B_R1.fastq.gz -> /lustre/isaac24/proj/UTK0505/rkucera/test2/reads/Sample_B_R1.fastq.gz
+│   ├── Sample_B_R1.trimmed.fastq.gz
+│   ├── Sample_B_R2.fastq.gz -> /lustre/isaac24/proj/UTK0505/rkucera/test2/reads/Sample_B_R2.fastq.gz
+│   ├── Sample_B_R2.trimmed.fastq.gz
+│   ├── Sample_C.fastp.html
+│   ├── Sample_C.fastp.json
+│   ├── Sample_C_R1.fastq.gz -> /lustre/isaac24/proj/UTK0505/rkucera/test2/reads/Sample_C_R1.fastq.gz
+│   ├── Sample_C_R1.trimmed.fastq.gz
+│   ├── Sample_C_R2.fastq.gz -> /lustre/isaac24/proj/UTK0505/rkucera/test2/reads/Sample_C_R2.fastq.gz
+│   ├── Sample_C_R2.trimmed.fastq.gz
+│   ├── Sample_D.fastp.html
+│   ├── Sample_D.fastp.json
+│   ├── Sample_D_R1.fastq.gz -> /lustre/isaac24/proj/UTK0505/rkucera/test2/reads/Sample_D_R1.fastq.gz
+│   ├── Sample_D_R1.trimmed.fastq.gz
+│   ├── Sample_D_R2.fastq.gz -> /lustre/isaac24/proj/UTK0505/rkucera/test2/reads/Sample_D_R2.fastq.gz
+│   ├── Sample_D_R2.trimmed.fastq.gz
+│   ├── fastp_loop.txt
+│   ├── fastp_multiqc_report.html
+│   └── fastp_multiqc_report_data
+│       ├── fastp-insert-size-plot.txt
+│       ├── fastp-seq-content-gc-plot_Read_1_After_filtering.txt
+│       ├── fastp-seq-content-gc-plot_Read_1_Before_filtering.txt
+│       ├── fastp-seq-content-gc-plot_Read_2_After_filtering.txt
+│       ├── fastp-seq-content-gc-plot_Read_2_Before_filtering.txt
+│       ├── fastp-seq-content-n-plot_Read_1_After_filtering.txt
+│       ├── fastp-seq-content-n-plot_Read_1_Before_filtering.txt
+│       ├── fastp-seq-content-n-plot_Read_2_After_filtering.txt
+│       ├── fastp-seq-content-n-plot_Read_2_Before_filtering.txt
+│       ├── fastp-seq-quality-plot_Read_1_After_filtering.txt
+│       ├── fastp-seq-quality-plot_Read_1_Before_filtering.txt
+│       ├── fastp-seq-quality-plot_Read_2_After_filtering.txt
+│       ├── fastp-seq-quality-plot_Read_2_Before_filtering.txt
+│       ├── fastp_filtered_reads_plot.txt
+│       ├── llms-full.txt
+│       ├── multiqc.log
+│       ├── multiqc.parquet
+│       ├── multiqc_citations.txt
+│       ├── multiqc_data.json
+│       ├── multiqc_fastp.txt
+│       ├── multiqc_general_stats.txt
+│       ├── multiqc_software_versions.txt
+│       └── multiqc_sources.txt
+├── fastqc
+│   ├── Sample_A_R1_fastqc.html
+│   ├── Sample_A_R1_fastqc.zip
+│   ├── Sample_A_R2_fastqc.html
+│   ├── Sample_A_R2_fastqc.zip
+│   ├── Sample_B_R1_fastqc.html
+│   ├── Sample_B_R1_fastqc.zip
+│   ├── Sample_B_R2_fastqc.html
+│   ├── Sample_B_R2_fastqc.zip
+│   ├── Sample_C_R1_fastqc.html
+│   ├── Sample_C_R1_fastqc.zip
+│   ├── Sample_C_R2_fastqc.html
+│   ├── Sample_C_R2_fastqc.zip
+│   ├── Sample_D_R1_fastqc.html
+│   ├── Sample_D_R1_fastqc.zip
+│   ├── Sample_D_R2_fastqc.html
+│   ├── Sample_D_R2_fastqc.zip
+│   ├── fast_qc_loop.txt
+│   ├── multiqc_data
+│   │   ├── fastqc-status-check-heatmap.txt
+│   │   ├── fastqc_adapter_content_plot.txt
+│   │   ├── fastqc_overrepresented_sequences_plot.txt
+│   │   ├── fastqc_per_base_n_content_plot.txt
+│   │   ├── fastqc_per_base_sequence_quality_plot.txt
+│   │   ├── fastqc_per_sequence_gc_content_plot_Counts.txt
+│   │   ├── fastqc_per_sequence_gc_content_plot_Percentages.txt
+│   │   ├── fastqc_per_sequence_quality_scores_plot.txt
+│   │   ├── fastqc_sequence_counts_plot.txt
+│   │   ├── fastqc_sequence_duplication_levels_plot.txt
+│   │   ├── fastqc_top_overrepresented_sequences_table.txt
+│   │   ├── llms-full.txt
+│   │   ├── multiqc.log
+│   │   ├── multiqc.parquet
+│   │   ├── multiqc_citations.txt
+│   │   ├── multiqc_data.json
+│   │   ├── multiqc_fastqc.txt
+│   │   ├── multiqc_general_stats.txt
+│   │   ├── multiqc_software_versions.txt
+│   │   └── multiqc_sources.txt
+│   └── multiqc_report.html
+└── test2_vcf_results_plots
+    ├── plot_VCF_stats.py
+    ├── test2_data.filteredMQ40DP10.vcf.gz
+    └── vcf_metrics
+        ├── all_vcf_metric_summary_stats.tsv
+        └── test2_data.filteredMQ40DP10
+            ├── test2_data.filteredMQ40DP10.sample_metric_distributions.png
+            ├── test2_data.filteredMQ40DP10.site_metric_distributions.png
+            └── test2_data.filteredMQ40DP10.vcf_metric_summary_stats.tsv
+
+17 directories, 279 files
 
 ```
 
