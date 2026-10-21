@@ -84,7 +84,10 @@ Minimum one paragraph each.
 3. What is log command?
 
 > How specifically would you assess the results of this pipeline for accuracy?
+Compare raw files to filtered files and check FPs and FNs to see if it was too stringent or not enough.
 
 > What did the labs teach you that turned out to matter for evaluating the AI-generated code?
+How to set parameters for calling certain bases based on quality and depth. Matters for fine-tuning analysis.
 
 > What is the value of learning about a computational genomics task before using AI for it — or is there none?
+Value is that you can see where AI is wrong in finer details or know what needs correcting to allow code to run properly for various applications.
