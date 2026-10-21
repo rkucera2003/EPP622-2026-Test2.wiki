@@ -23,9 +23,9 @@ here is `directory` in text
 
 Your Name: Ryan Kucera
 
-Server: -
+Server: sphinx
 
-Repository URL: -
+Repository URL: https://github.com/rkucera2003/EPP622-2026-Test2/wiki
 
 ## Setup
 
