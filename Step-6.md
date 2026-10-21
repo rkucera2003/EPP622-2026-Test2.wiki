@@ -18,7 +18,7 @@ python3 evaluate_snps_v4.py \
     --truth truth_snps.vcf --calls attempt2_test2_data.raw.vcf.gz \
     --all-samples --tag strict --outdir outdir```
 #code for gentle filter data
-
+```
 
 ## Directory structure
 
@@ -26,9 +26,9 @@ From `this folder` that holds all my analysis, here is the directory structure (
 
 ```
 #output of tree command:
-```
 
 ```
+
 ### Results
 
 | Sample | Filter | TP | FP | FN | Precision | Recall | F1 |
