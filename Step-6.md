@@ -78,9 +78,9 @@ prompt, and the date. Points for doing this are part of your final test."
 Minimum one paragraph each.
 
 > Three things it got right.
-1. Trimmed polyG tail
-2. detected for adapter sequence
-3. Only included base quality score 20 or higher in SNP calling
+1. Trimmed polyG tail command was included in fastqc.
+2. Had line with code to detect for adapter sequence in fastqc.
+3. Only included base quality score 20 or higher in SNP calling.
 
 > Three things you don't understand and would want to learn more about before using. Or do you understand all of it? If so be ready to answer questions about it.
 1. What is gatk command?
@@ -89,12 +89,11 @@ Minimum one paragraph each.
 
 > How specifically would you assess the results of this pipeline for accuracy?
 
-Compare raw files to filtered files and check FPs and FNs to see if it was too stringent or not enough.
+I would run premade reads through the pipeline to verify it can call SNPs correctly in the right place. I would look at the bam and vcf files in IGV to see if called variants are correct. I could also compare raw files to filtered files and check FPs and FNs to see if it was too stringent or not enough.
 
 > What did the labs teach you that turned out to matter for evaluating the AI-generated code?
 
-How to set parameters for calling certain bases based on quality and depth. Matters for fine-tuning analysis.
+Labs taught me that sequence quality and errors can affect SNPs called. It also showed me how to set parameters for calling SNPs in a gentle or stringent way. This could help me in the future evaluate whether AI code is producing correct results by comparing its variant calls to the truth set and looking at specific locations in IGV.
 
 > What is the value of learning about a computational genomics task before using AI for it — or is there none?
-
-Value is that you can see where AI is wrong in finer details or know what needs correcting to allow code to run properly for various applications.
+Learning about a computational genomics task without using AI is valuable because it allows you to know whether other code and results are accurate rather than assuming they are correct. Understanding how sequencing quality, SNP calling, and filtering all lead to the result helps me recognize where errors could occur. AI can generate good code, but without the users foundational knowledge it is hard to know if the results can be trusted.
