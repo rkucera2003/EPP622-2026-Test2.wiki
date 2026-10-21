@@ -26,11 +26,6 @@ done
 multiqc .
 # this runs multiqc on all our fastqc and outputs in current directory: /lustre/isaac24/proj/UTK0505/rkucera/test2/analyses/fastqc
 ```
-Comments 
-
-```
-commands
-```
 
 MultiQC gives a rounded number for total reads and does not report total bases per sample. To find out those numbers use this:
 
