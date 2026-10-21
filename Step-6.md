@@ -51,6 +51,7 @@ From `this folder` that holds all my analysis, here is the directory structure (
 Minimum one paragraph each.
 
 > How did samples differ from each other in read count versus in read quality? Why does each matter for SNP calling?
+
 Samples A, C, and D had identical read counts, about 4.5x many reads as sample B. However, only sample A was without error. Sample B had low coverage but better quality than sample D and less adapter/polyG content that sample C. Each of these errors matter for SNP calling because low coverage, high adapter/polG content, and low quality can lower the confidence in a mutation being true. 
 
 > What are the relative merits and drawbacks of filtering? Interpret the above chart in terms of the original quality issues, and how those yielded different outcomes. When is filtering a good idea vs when it is it a bad idea? Think specifically about false positives vs false negatives.
