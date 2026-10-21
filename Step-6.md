@@ -274,57 +274,48 @@ From `this folder` that holds all my analysis, here is the directory structure (
 │       ├── multiqc_general_stats.txt
 │       ├── multiqc_software_versions.txt
 │       └── multiqc_sources.txt
-├── fastqc
-│   ├── Sample_A_R1_fastqc.html
-│   ├── Sample_A_R1_fastqc.zip
-│   ├── Sample_A_R2_fastqc.html
-│   ├── Sample_A_R2_fastqc.zip
-│   ├── Sample_B_R1_fastqc.html
-│   ├── Sample_B_R1_fastqc.zip
-│   ├── Sample_B_R2_fastqc.html
-│   ├── Sample_B_R2_fastqc.zip
-│   ├── Sample_C_R1_fastqc.html
-│   ├── Sample_C_R1_fastqc.zip
-│   ├── Sample_C_R2_fastqc.html
-│   ├── Sample_C_R2_fastqc.zip
-│   ├── Sample_D_R1_fastqc.html
-│   ├── Sample_D_R1_fastqc.zip
-│   ├── Sample_D_R2_fastqc.html
-│   ├── Sample_D_R2_fastqc.zip
-│   ├── fast_qc_loop.txt
-│   ├── multiqc_data
-│   │   ├── fastqc-status-check-heatmap.txt
-│   │   ├── fastqc_adapter_content_plot.txt
-│   │   ├── fastqc_overrepresented_sequences_plot.txt
-│   │   ├── fastqc_per_base_n_content_plot.txt
-│   │   ├── fastqc_per_base_sequence_quality_plot.txt
-│   │   ├── fastqc_per_sequence_gc_content_plot_Counts.txt
-│   │   ├── fastqc_per_sequence_gc_content_plot_Percentages.txt
-│   │   ├── fastqc_per_sequence_quality_scores_plot.txt
-│   │   ├── fastqc_sequence_counts_plot.txt
-│   │   ├── fastqc_sequence_duplication_levels_plot.txt
-│   │   ├── fastqc_top_overrepresented_sequences_table.txt
-│   │   ├── llms-full.txt
-│   │   ├── multiqc.log
-│   │   ├── multiqc.parquet
-│   │   ├── multiqc_citations.txt
-│   │   ├── multiqc_data.json
-│   │   ├── multiqc_fastqc.txt
-│   │   ├── multiqc_general_stats.txt
-│   │   ├── multiqc_software_versions.txt
-│   │   └── multiqc_sources.txt
-│   └── multiqc_report.html
-└── test2_vcf_results_plots
-    ├── plot_VCF_stats.py
-    ├── test2_data.filteredMQ40DP10.vcf.gz
-    └── vcf_metrics
-        ├── all_vcf_metric_summary_stats.tsv
-        └── test2_data.filteredMQ40DP10
-            ├── test2_data.filteredMQ40DP10.sample_metric_distributions.png
-            ├── test2_data.filteredMQ40DP10.site_metric_distributions.png
-            └── test2_data.filteredMQ40DP10.vcf_metric_summary_stats.tsv
+└── fastqc
+    ├── Sample_A_R1_fastqc.html
+    ├── Sample_A_R1_fastqc.zip
+    ├── Sample_A_R2_fastqc.html
+    ├── Sample_A_R2_fastqc.zip
+    ├── Sample_B_R1_fastqc.html
+    ├── Sample_B_R1_fastqc.zip
+    ├── Sample_B_R2_fastqc.html
+    ├── Sample_B_R2_fastqc.zip
+    ├── Sample_C_R1_fastqc.html
+    ├── Sample_C_R1_fastqc.zip
+    ├── Sample_C_R2_fastqc.html
+    ├── Sample_C_R2_fastqc.zip
+    ├── Sample_D_R1_fastqc.html
+    ├── Sample_D_R1_fastqc.zip
+    ├── Sample_D_R2_fastqc.html
+    ├── Sample_D_R2_fastqc.zip
+    ├── fast_qc_loop.txt
+    ├── multiqc_data
+    │   ├── fastqc-status-check-heatmap.txt
+    │   ├── fastqc_adapter_content_plot.txt
+    │   ├── fastqc_overrepresented_sequences_plot.txt
+    │   ├── fastqc_per_base_n_content_plot.txt
+    │   ├── fastqc_per_base_sequence_quality_plot.txt
+    │   ├── fastqc_per_sequence_gc_content_plot_Counts.txt
+    │   ├── fastqc_per_sequence_gc_content_plot_Percentages.txt
+    │   ├── fastqc_per_sequence_quality_scores_plot.txt
+    │   ├── fastqc_sequence_counts_plot.txt
+    │   ├── fastqc_sequence_duplication_levels_plot.txt
+    │   ├── fastqc_top_overrepresented_sequences_table.txt
+    │   ├── llms-full.txt
+    │   ├── multiqc.log
+    │   ├── multiqc.parquet
+    │   ├── multiqc_citations.txt
+    │   ├── multiqc_data.json
+    │   ├── multiqc_fastqc.txt
+    │   ├── multiqc_general_stats.txt
+    │   ├── multiqc_software_versions.txt
+    │   └── multiqc_sources.txt
+    └── multiqc_report.html
 
-17 directories, 279 files
+14 directories, 273 files
 
 ```
 
