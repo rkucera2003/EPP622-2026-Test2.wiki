@@ -65,11 +65,15 @@ FN 1: NC_001141.2:4,969-5,008
 
 This is an evaluation of the pipeline you generated at the beginning of the learning module. Provide full sentences and thoughtful rationale.
 
-Model used:
+Model used: Claude Opus 5 (Anthropic)
 
-Date generated:
+Date generated: 2026-09-18 (UTC)
 
-Exact prompt:
+Exact prompt: "Ask an AI assistant of your choice to write you a complete short-read SNP
+calling pipeline for a haploid fungal genome, starting from paired FASTQ and
+ending at a filtered VCF. Do not edit it. Do not run it. Submit the raw
+output verbatim, plus a note recording which model you used, the exact
+prompt, and the date. Points for doing this are part of your final test."
 
 Minimum one paragraph each.
 
@@ -84,10 +88,13 @@ Minimum one paragraph each.
 3. What is log command?
 
 > How specifically would you assess the results of this pipeline for accuracy?
+
 Compare raw files to filtered files and check FPs and FNs to see if it was too stringent or not enough.
 
 > What did the labs teach you that turned out to matter for evaluating the AI-generated code?
+
 How to set parameters for calling certain bases based on quality and depth. Matters for fine-tuning analysis.
 
 > What is the value of learning about a computational genomics task before using AI for it — or is there none?
+
 Value is that you can see where AI is wrong in finer details or know what needs correcting to allow code to run properly for various applications.
