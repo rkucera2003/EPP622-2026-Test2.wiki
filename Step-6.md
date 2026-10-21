@@ -54,8 +54,10 @@ Minimum one paragraph each.
 Samples A, C, and D had identical read counts, about 4.5x many reads as sample B. However, only sample A was without error. Sample B had low coverage but better quality than sample D and less adapter/polyG content that sample C. Each of these errors matter for SNP calling because low coverage, high adapter/polG content, and low quality can lower the confidence in a mutation being true. 
 
 > What are the relative merits and drawbacks of filtering? Interpret the above chart in terms of the original quality issues, and how those yielded different outcomes. When is filtering a good idea vs when it is it a bad idea? Think specifically about false positives vs false negatives.
+
 Filtering is good to remove false positives from your dataset. However, if the filtering is too stringent it can remove true variants. This is shown in the above table, where false positives are eliminated when filtering gets more strict- but false negatives increase instead. Filtering is a good idea when the original data has errors in sequencing that cause false positives. Filtering is not beneficial when the raw data doesn't have false positives and may instead remove real variants.
 > Pick **two false negatives** and **two false positives**, from any sample. For each, tell me the sample, tell me the chromosome and coordinate location, put in a screenshot of IGV or JBrowse, and explain the specific cause of the FN or FP call.
+
 FN 1: NC_001141.2:4,969-5,008
 <img width="1273" height="678" alt="image" src="https://github.com/user-attachments/assets/ee07949b-6572-446c-9e40-88216cda8942" />
 
