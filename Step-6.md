@@ -74,8 +74,14 @@ Exact prompt:
 Minimum one paragraph each.
 
 > Three things it got right.
+1. Trimmed polyG tail
+2. detected for adapter sequence
+3. Only included base quality score 20 or higher in SNP calling
 
 > Three things you don't understand and would want to learn more about before using. Or do you understand all of it? If so be ready to answer questions about it.
+1. What is gatk command?
+2. What is --java-options flag?
+3. What is log command?
 
 > How specifically would you assess the results of this pipeline for accuracy?
 
